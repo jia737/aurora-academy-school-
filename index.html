@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102746">
+<title>Aurora Academy School</title>
+<style>
+:root{--navy:#102746;--blue:#244b73;--silver:#c9d2dc;--bg:#eef2f6;--card:#fff;--ink:#1b2b3d;--muted:#738195;--line:#e1e7ed;--gold:#d5b46d;--green:#3d866e;--red:#a64e53;--shadow:0 5px 22px #1027460b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;padding-bottom:env(safe-area-inset-bottom)}button,input,select,textarea{font:inherit}button{cursor:pointer}header{background:linear-gradient(115deg,#102746,#294e76);color:white;padding:15px max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:20;box-shadow:0 3px 14px #10274622}.brand{display:flex;align-items:center;gap:10px}.crest{height:42px;width:42px;border:1.5px solid #d9e3ed;border-radius:50%;display:grid;place-items:center;font-size:21px;color:#e8d6a8}.brand b{font-size:14px;letter-spacing:.7px;display:block}.brand small{font-size:10px;color:#c5d2df}.top{display:flex;gap:7px;flex-wrap:wrap}.chip{font-size:11px;background:#ffffff17;border:1px solid #ffffff30;padding:7px 10px;border-radius:30px;white-space:nowrap}.shell{max-width:1400px;margin:auto;display:grid;grid-template-columns:210px 1fr;min-height:calc(100vh - 72px)}aside{background:#fff;border-right:1px solid var(--line);padding:15px 10px;position:sticky;top:72px;height:calc(100vh - 72px);overflow:auto}.navgroup{font-size:9px;letter-spacing:1.5px;color:#9aa6b3;padding:13px 11px 5px}.nav{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;text-align:left;color:#536478;padding:11px 12px;border-radius:10px;font-size:13px;margin:2px 0}.nav.active,.nav:hover{background:#eaf0f6;color:var(--navy);font-weight:700}.nav span:first-child{width:19px;text-align:center}main{padding:clamp(14px,3vw,30px);min-width:0}.pagehead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:17px}.pagehead h1{font-size:24px;color:var(--navy);margin:0 0 5px}.pagehead p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.daypill{font-size:11px;color:#52677d;background:white;border:1px solid var(--line);padding:8px 10px;border-radius:9px}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:13px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:var(--shadow);min-width:0}.c12{grid-column:span 12}.c8{grid-column:span 8}.c7{grid-column:span 7}.c6{grid-column:span 6}.c5{grid-column:span 5}.c4{grid-column:span 4}.c3{grid-column:span 3}.card h2,.card h3{color:var(--navy);margin:0 0 12px}.card h2{font-size:17px}.card h3{font-size:14px}.hero{background:linear-gradient(115deg,#17385d,#456b91);color:#fff;border-radius:15px;padding:22px;min-height:170px;position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:20px;top:-16px;font-size:130px;color:#ffffff13}.hero h2{color:white;font-size:23px;margin:0 0 8px}.hero p{font-size:12px;color:#d8e3ed;max-width:570px;line-height:1.7;margin:0 0 15px}.btn{border:0;border-radius:9px;padding:10px 13px;font-size:12px;font-weight:700}.primary{background:var(--navy);color:white}.light{background:#eef3f7;color:var(--navy)}.gold{background:#f5eddc;color:#70551c}.danger{background:#f8e9e9;color:#93494d}.smallbtn{padding:7px 9px;font-size:11px}.btn:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.muted{color:var(--muted)}.tiny{font-size:10px;color:var(--muted);line-height:1.5}.big{font-size:26px;font-weight:800;color:var(--navy)}.progress{height:7px;border-radius:20px;background:#edf1f5;overflow:hidden;margin:8px 0}.progress i{height:100%;display:block;background:#5d83a9;border-radius:20px}.list{display:grid;gap:0}.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #edf0f3}.item:last-child{border-bottom:0}.person{display:flex;align-items:center;gap:9px;min-width:0}.avatar{width:38px;height:38px;border-radius:12px;background:#eaf0f6;display:grid;place-items:center;font-size:19px;flex-shrink:0}.person b{display:block;font-size:12px}.person small{display:block;font-size:10px;color:var(--muted);margin-top:3px}.tag{background:#edf3f8;color:#385c7e;border-radius:20px;padding:5px 8px;font-size:10px;white-space:nowrap}.notice{background:#f3f6f9;border-radius:10px;padding:11px;font-size:11px;color:#5d6c7c;line-height:1.6}.field{margin:10px 0}.field label{font-size:11px;color:var(--muted);display:block;margin:0 0 5px}.field input,.field select,.field textarea,input,select,textarea{width:100%;border:1px solid #dce3ea;border-radius:9px;padding:10px;background:#fff;color:var(--ink);font-size:12px;outline:none}.field textarea{min-height:70px;resize:vertical}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f5f7fa;border-radius:10px;padding:10px}.stat b{display:block;color:var(--navy);font-size:20px}.stat small{font-size:10px;color:var(--muted)}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:11px;min-width:510px}th,td{text-align:left;padding:9px 7px;border-bottom:1px solid #edf0f3}th{font-size:10px;color:var(--muted)}.empty{text-align:center;padding:25px;color:var(--muted);font-size:12px}.toast{position:fixed;z-index:99;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;background:#102746;color:#fff;border-radius:12px;padding:11px 15px;font-size:12px;box-shadow:0 8px 30px #0003;transition:.2s;max-width:90%;text-align:center;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.bottomnav{display:none}.modalback{position:fixed;inset:0;background:#0b1c2e88;z-index:50;display:grid;place-items:center;padding:18px}.modal{width:min(500px,100%);max-height:85vh;overflow:auto;background:#fff;border-radius:16px;padding:18px;box-shadow:0 15px 50px #0003}.modal h2{margin:0 0 10px;color:var(--navy);font-size:18px}.modalfoot{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}.hide{display:none!important}
+@media(max-width:800px){.shell{display:block}aside{display:none}main{padding:14px 12px 88px}.c8,.c7,.c6,.c5,.c4,.c3{grid-column:span 12}.pagehead h1{font-size:21px}.hero{padding:18px;min-height:155px}.hero h2{font-size:21px}.top{gap:5px}.chip{font-size:10px;padding:6px 8px}.brand b{font-size:12px}.brand small{font-size:9px}.bottomnav{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:7px 4px calc(7px + env(safe-area-inset-bottom));justify-content:space-around;box-shadow:0 -4px 15px #1027460a}.bottomnav button{border:0;background:transparent;color:#69788a;font-size:9px;display:grid;justify-items:center;gap:3px;padding:4px 5px}.bottomnav button b{font-size:18px;font-weight:400}.bottomnav button.active{color:var(--navy);font-weight:800}.stats{gap:6px}.stat{padding:8px}.stat b{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="crest">✦</div><div><b>AURORA ACADEMY SCHOOL</b><small>SMART CAMPUS · VIRTUAL SCHOOL LIFE</small></div></div>
+ <div class="top"><div class="chip">🪙 <b id="coinTop">300</b> CC</div><div class="chip">🏠 <b id="houseTop">WATER</b></div><div class="chip">📆 Day <b id="dayTop">1</b></div></div>
+</header>
+<div class="shell">
+<aside>
+ <div class="navgroup">CAMPUS</div>
+ <button class="nav active" data-page="home"><span>🏛️</span>校园首页</button>
+ <button class="nav" data-page="learn"><span>📚</span>课程与学习</button>
+ <button class="nav" data-page="teachers"><span>👩‍🏫</span>AI 教师</button>
+ <button class="nav" data-page="students"><span>🧑‍🎓</span>学生社区</button>
+ <button class="nav" data-page="activities"><span>🏅</span>课外活动</button>
+ <button class="nav" data-page="campus"><span>🏫</span>探索校园</button>
+ <div class="navgroup">MY SCHOOL</div>
+ <button class="nav" data-page="records"><span>📊</span>我的档案</button>
+ <button class="nav" data-page="settings"><span>⚙️</span>设置</button>
+</aside>
+<main id="app"></main>
+</div>
+<nav class="bottomnav" id="bottomnav">
+ <button data-page="home" class="active"><b>🏛️</b>首页</button>
+ <button data-page="learn"><b>📚</b>学习</button>
+ <button data-page="students"><b>🧑‍🎓</b>学生</button>
+ <button data-page="activities"><b>🏅</b>活动</button>
+ <button data-page="records"><b>📊</b>档案</button>
+</nav>
+<div id="toast" class="toast"></div><div id="modalroot"></div>
+<script>
+const KEY="AAS_V1_SAVE";
+const subjects=[
+ {name:"Bahasa Melayu",topic:"Tatabahasa dan pemahaman",desc:"词汇、语法、阅读与写作"},
+ {name:"English",topic:"Reading and communication",desc:"阅读、语法、写作与口语"},
+ {name:"Mathematics",topic:"Numbers and algebra",desc:"概念理解、计算与应用"},
+ {name:"Science",topic:"Scientific thinking",desc:"科学概念、观察与探究"},
+ {name:"Sejarah",topic:"Historical thinking",desc:"历史人物、事件与时间线"},
+ {name:"Geografi",topic:"Maps and environment",desc:"地图、环境与地理现象"},
+ {name:"中文",topic:"阅读与表达",desc:"阅读理解、词语与写作"},
+ {name:"RBT",topic:"Design and technology",desc:"设计思维与技术基础"}
+];
+const teachers=[
+ {name:"Alicia Tan",subject:"English",emoji:"👩🏻‍🏫",style:"温柔耐心",bio:"擅长语言表达、阅读理解与口语练习。"},
+ {name:"Daniel Lim",subject:"Mathematics",emoji:"👨🏻‍🏫",style:"逻辑严谨",bio:"喜欢把抽象概念拆解成清晰步骤。"},
+ {name:"Nur Aisyah",subject:"Science",emoji:"👩🏽‍🔬",style:"活泼互动",bio:"喜欢实验、观察和探索科学现象。"},
+ {name:"Mr. Chen",subject:"Sejarah",emoji:"👨🏻‍🏫",style:"故事型",bio:"用人物、事件和时间线带你认识历史。"},
+ {name:"Sofia Lee",subject:"Bahasa Melayu",emoji:"👩🏻‍🏫",style:"鼓励型",bio:"专注语法、写作和日常沟通。"},
+ {name:"Arif Hakim",subject:"Geografi",emoji:"🧑🏽‍🏫",style:"探索型",bio:"从地图、环境与真实案例理解地理。"},
+ {name:"Mei Lin",subject:"中文",emoji:"👩🏻‍🏫",style:"幽默轻松",bio:"通过例句、阅读和表达练习提升中文能力。"},
+ {name:"Adam Wong",subject:"RBT",emoji:"🧑🏻‍🏫",style:"创意实践",bio:"喜欢设计、制作与解决生活问题。"}
+];
+const seed=[
+ ["Aiden Tan","Form 1","FIRE","活泼开朗","Mathematics","Bahasa Melayu",74],
+ ["Mei Xuan Lee","Form 2","WATER","安静细心","Science","English",82],
+ ["Arif Ahmad","Form 3","EARTH","好胜认真","Sports","Sejarah",69],
+ ["Sofia Lim","Form 4","WIND","热心助人","English","Mathematics",88],
+ ["Ryan Wong","Form 3","FIRE","幽默健谈","Mathematics","Science",76],
+ ["Hana Ng","Form 2","WATER","独立好奇","Art","Bahasa Melayu",91],
+ ["Ethan Ong","Form 5","EARTH","认真负责","Science","Geografi",79],
+ ["Jia En Tan","Form 1","WIND","安静细心","中文","Mathematics",85],
+ ["Adam Rahman","Form 4","FIRE","热心助人","Sports","English",72],
+ ["Isabelle Chan","Form 3","WATER","活泼开朗","English","Sejarah",93],
+ ["Kai Wen Teoh","Form 2","EARTH","独立好奇","Mathematics","Bahasa Melayu",67],
+ ["Alya Hassan","Form 5","WIND","幽默健谈","Art","Science",84],
+ ["Lucas Lim","Form 1","FIRE","好胜认真","Science","中文",77],
+ ["Nadia Lee","Form 4","WATER","温柔耐心","English","Mathematics",89],
+ ["Zhi Hao Ng","Form 3","EARTH","安静细心","Mathematics","BM",73],
+ ["Amira Aziz","Form 2","WIND","热心助人","Science","Sejarah",81]
+];
+function fresh(){return {coins:300,house:"WATER",day:1,xp:0,lessons:[],activity:[],students:seed.map((s,i)=>({id:i+1,name:s[0],form:s[1],house:s[2],trait:s[3],strength:s[4],weak:s[5],level:s[6]})),log:["欢迎来到 Aurora Academy！校园生活正式开始。"],style:"温柔耐心",player:"Aurora Student",quizDone:0};}
+let S;
+try{S=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){S=fresh()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){};updateTop()}
+function updateTop(){document.getElementById("coinTop").textContent=S.coins;document.getElementById("houseTop").textContent=S.house;document.getElementById("dayTop").textContent=S.day}
+function log(t){S.log.unshift("第"+S.day+"天 · "+t);S.log=S.log.slice(0,25);save()}
+function toast(t){let e=document.getElementById("toast");e.textContent=t;e.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>e.classList.remove("show"),2100)}
+function head(title,desc){return `<div class="pagehead"><div><h1>${title}</h1><p>${desc}</p></div><div class="daypill">🌤️ 虚拟校园日 · Day ${S.day}</div></div>`}
+function card(title,body,cls="c6"){return `<section class="card ${cls}"><h3>${title}</h3>${body}</section>`}
+function go(p){document.querySelectorAll(".nav,.bottomnav button").forEach(b=>b.classList.toggle("active",b.dataset.page===p));render(p);window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+function render(p="home"){
+ updateTop();let a=document.getElementById("app");
+ if(p==="home"){
+ a.innerHTML=head("欢迎回到 Aurora Academy","你的校园正在运作。今天想先去哪里？")+`
+ <div class="grid">
+ <div class="c8 hero"><h2>Welcome to Aurora Academy</h2><p>一所属于你的虚拟智慧学校。从课堂学习到校园生活，从认识同学到参加活动，慢慢建立自己的校园故事。</p><button class="btn gold" onclick="go('learn')">开始今天的课程 →</button></div>
+ ${card("我的学生资料",`<div class="row"><div><div class="big">Form 3</div><div class="tiny">Lower Secondary · Class 3A</div><p class="tiny">House ${S.house}</p></div><div class="avatar" style="width:55px;height:55px;font-size:27px">🎓</div></div><div class="progress"><i style="width:${Math.min(100,S.xp)}%"></i></div><div class="tiny">学习成长值 ${S.xp}/100</div>`,"c4")}
+ ${card("📚 今日学习",`<div class="big">${S.lessons.length}<span class="tiny"> 节已完成</span></div><p class="tiny">完成 Quick Class，获得成长值和校园币。</p><button class="btn primary" onclick="go('learn')">进入课程</button>`,"c4")}
+ ${card("🧑‍🤝‍🧑 AI 学生",`<div class="big">${S.students.length}</div><p class="tiny">拥有不同性格、优势科目和校园生活的学生。</p><button class="btn light" onclick="go('students')">查看学生社区</button>`,"c4")}
+ ${card("🏅 课外活动",`<div class="big">${S.activity.length}</div><p class="tiny">你目前加入的活动。</p><button class="btn light" onclick="go('activities')">探索活动</button>`,"c4")}
+ ${card("🗓️ 今日虚拟课程表",`<div class="list">${["08:00 · Mathematics · Daniel Lim","09:00 · Science · Nur Aisyah","10:15 · English · Alicia Tan","11:15 · Sejarah · Mr. Chen"].map((x,i)=>`<div class="item"><span class="tiny">${x}</span><span class="tag">${S.lessons.includes(i)?"已完成":"Quick Class"}</span></div>`).join("")}</div>`,"c7")}
+ ${card("✨ 校园动态",`<div class="list">${S.log.slice(0,5).map(x=>`<div class="item"><span class="tiny">${x}</span></div>`).join("")}</div>`,"c5")}
+ ${card("🎯 今日目标",`<div class="row"><span class="tiny">完成一节 Quick Class</span><span class="tag">${S.lessons.length?"已完成":"待完成"}</span></div><div class="row" style="margin-top:10px"><span class="tiny">认识一位同学</span><span class="tag">可选任务</span></div><div class="row" style="margin-top:10px"><span class="tiny">探索校园设施</span><span class="tag">可选任务</span></div>`,"c12")}
+ </div>`;
+ }
+ if(p==="learn"){
+ a.innerHTML=head("课程与学习","正式课程 + 拓展知识 + 自由探索。现实生活忙碌时不必强制上线。")+`<div class="grid">
+ ${card("📖 今日 Quick Class · 5–15 分钟",`<div class="list">${subjects.map((s,i)=>`<div class="item"><div><b style="font-size:12px">${s.name}</b><div class="tiny">${s.desc}</div></div><button class="btn ${S.lessons.includes(i)?"light":"primary"} smallbtn" ${S.lessons.includes(i)?"disabled":""} onclick="startClass(${i})">${S.lessons.includes(i)?"已完成":"开始上课"}</button></div>`).join("")}</div>`,"c7")}
+ ${card("🌱 自由探索",`<div class="field"><label>选择科目</label><select id="freeSub">${subjects.map((s,i)=>`<option value="${i}">${s.name}</option>`).join("")}</select></div><div class="field"><label>想学习的内容</label><input id="freeTopic" placeholder="例如：人体神经系统"></div><button class="btn primary" onclick="freeLearn()">开始自由学习</button><div class="notice" style="margin-top:12px">自由学习不受虚拟课程表限制。此原型会记录学习活动；AI 深度讲解功能需在后续接入模型服务。</div>`,"c5")}
+ ${card("📈 学习进度",`<div class="row"><span class="tiny">学习成长值</span><b>${S.xp}/100</b></div><div class="progress"><i style="width:${Math.min(100,S.xp)}%"></i></div><div class="stats"><div class="stat"><b>${S.lessons.length}</b><small>完成课程</small></div><div class="stat"><b>${S.quizDone}</b><small>完成小测</small></div><div class="stat"><b>${S.xp}</b><small>成长值</small></div></div>`,"c12")}
+ </div>`;
+ }
+ if(p==="teachers"){
+ a.innerHTML=head("AI 教师团队","每科一位专属主老师，可调整互动风格；教师档案与教学设定集中管理。")+`<div class="grid">
+ ${card("👩‍🏫 专属主老师",`<div class="list">${teachers.map((t,i)=>`<div class="item"><div class="person"><div class="avatar">${t.emoji}</div><div><b>${t.name} · ${t.subject}</b><small>Main Teacher · ${t.style}</small></div></div><button class="btn light smallbtn" onclick="teacherProfile(${i})">查看档案</button></div>`).join("")}</div>`,"c7")}
+ ${card("教师档案",`<div id="teacherProfile"><div class="avatar" style="width:54px;height:54px">👩🏻‍🏫</div><h2 style="margin:9px 0 4px">Alicia Tan</h2><span class="tag">English · Main Teacher</span><p class="tiny">擅长语言表达、阅读理解与口语练习。</p></div><div class="field"><label>我的偏好互动风格</label><select id="styleSelect" onchange="S.style=this.value;save();toast('互动风格已保存')">${["温柔耐心","逻辑严谨","幽默轻松","活泼互动","严格要求","故事型"].map(x=>`<option ${x===S.style?"selected":""}>${x}</option>`).join("")}</select></div><div class="notice">不同形象、语音及真正 AI 对话功能会在接入 AI 服务后启用。当前教师档案和风格选择可操作。</div>`,"c5")}
+ ${card("教师社区",`<p class="tiny">虚拟教师拥有共同的教师社区设定：</p><div class="list">${["教师办公室与休息室","跨科目备课与课程合作","教师会议与学科讨论","教师培训与专业发展"].map(x=>`<div class="item"><span class="tiny">✦ ${x}</span><span class="tag">规划中</span></div>`).join("")}</div>`,"c12")}
+ </div>`;
+ }
+ if(p==="students"){
+ a.innerHTML=head("AI 学生社区","校园里的学生各有性格、学习优势和兴趣。家庭背景不纳入学生资料。")+`<div class="grid">
+ ${card("学生名册",`<div class="row"><div class="tiny">目前模拟学生：${S.students.length} 人</div><button class="btn primary smallbtn" onclick="newStudent()">＋ 招收新生</button></div><div class="field"><label>搜索学生</label><input id="studentSearch" placeholder="输入学生姓名" oninput="filterStudents()"></div><div class="field"><label>筛选年级</label><select id="formFilter" onchange="filterStudents()"><option value="">全部年级</option>${[1,2,3,4,5].map(n=>`<option>Form ${n}</option>`).join("")}</select></div><div id="studentTable" class="tablewrap"></div>`,"c12")}
+ </div>`;filterStudents();
+ }
+ if(p==="activities"){
+ const acts=[["🧭","制服团体","团队合作、纪律与服务",20],["🏀","篮球","训练与校内联赛",35],["🏸","羽毛球","球拍运动与技巧训练",35],["⚽","足球","团队运动与比赛",35],["🎨","艺术学会","创作、展览与合作项目",15],["🤖","STEM 学会","科学、技术与创新",15],["🎭","表演艺术学会","舞台、戏剧与才艺活动",15],["📷","摄影学会","摄影实践与作品展示",15],["🌿","环保学会","校园生态与环保行动",15]];
+ a.innerHTML=head("课外活动中心","选择兴趣活动，参加训练、项目和校园赛事。校园币为游戏内虚拟货币。")+`<div class="grid">
+ ${card("🏅 活动目录",`<div class="list">${acts.map(x=>`<div class="item"><div class="person"><div class="avatar">${x[0]}</div><div><b>${x[1]}</b><small>${x[2]} · ${x[3]} CC/学年</small></div></div><button class="btn ${S.activity.includes(x[1])?"light":"primary"} smallbtn" onclick="joinActivity('${x[1]}',${x[3]})">${S.activity.includes(x[1])?"已加入":"加入"}</button></div>`).join("")}</div>`,"c7")}
+ ${card("我的活动",S.activity.length?`<div class="list">${S.activity.map(x=>`<div class="item"><b style="font-size:12px">${x}</b><span class="tag">Active Member</span></div>`).join("")}</div>`:`<div class="empty">你还没有加入活动。<br>选一个喜欢的开始吧！</div>`,"c5")}
+ ${card("活动规则",`<div class="notice">小学至中学学生每学年最低参与要求：1 项制服团体、1 项体育、1 个学会。当前版本为个人游戏原型，活动加入和校园币扣除已可体验；完整学年评估及 AI 学生社团自治将在后续扩展。</div>`,"c12")}
+ </div>`;
+ }
+ if(p==="campus"){
+ const places=[["🏛️","中央广场","校园中心集合与活动空间"],["📚","中央图书馆","阅读、自习与小组讨论"],["🔬","科学中心","科学探索与实验学习"],["🎭","表演艺术中心","音乐、舞蹈与戏剧"],["🏟️","体育中心","球类运动与体能训练"],["🍽️","校园食堂","用餐与同学交流"],["🏠","学生宿舍","住宿与宿舍生活"],["🛍️","商业生活中心","文具、书店与校园商店"],["🩺","AAS Health Centre","校园健康与护理服务"],["🛡️","Campus Security Centre","校园安全与门禁管理"]];
+ a.innerHTML=head("探索校园","选择校园建筑，发现 Aurora Academy 的不同空间。")+`<div class="grid">${places.map((x,i)=>`<div class="c4 card"><div class="row"><div class="avatar" style="width:46px;height:46px;font-size:23px">${x[0]}</div><span class="tag">Campus Building</span></div><h3 style="margin:12px 0 5px">${x[1]}</h3><p class="tiny">${x[2]}</p><button class="btn light smallbtn" onclick="visitPlace('${x[1]}')">前往探索</button></div>`).join("")}</div>`;
+ }
+ if(p==="records"){
+ a.innerHTML=head("我的学生档案","校园币、学习成果、活动参与及校园经历。")+`<div class="grid">
+ ${card("我的数据",`<div class="stats"><div class="stat"><b>${S.coins}</b><small>校园币 CC</small></div><div class="stat"><b>${S.lessons.length}</b><small>完成课程</small></div><div class="stat"><b>${S.activity.length}</b><small>加入活动</small></div></div><div class="progress"><i style="width:${Math.min(100,S.xp)}%"></i></div><div class="tiny">学习成长值 ${S.xp}/100 · 小测完成 ${S.quizDone} 次</div>`,"c12")}
+ ${card("校园经历",S.log.length?`<div class="list">${S.log.map(x=>`<div class="item"><span class="tiny">${x}</span></div>`).join("")}</div>`:`<div class="empty">暂时没有记录。</div>`,"c7")}
+ ${card("我的个人资料",`<div class="field"><label>玩家昵称</label><input id="playerName" value="${esc(S.player)}"></div><div class="field"><label>House</label><select id="playerHouse">${["FIRE","WATER","EARTH","WIND"].map(x=>`<option ${x===S.house?"selected":""}>${x}</option>`).join("")}</select></div><button class="btn primary" onclick="saveProfile()">保存资料</button>`,"c5")}
+ </div>`;
+ }
+ if(p==="settings"){
+ a.innerHTML=head("游戏设置","管理本机游戏存档和基本选项。")+`<div class="grid">
+ ${card("本机存档",`<div class="notice">游戏进度会自动保存在当前 iPhone / 浏览器的本机储存空间。清除浏览器资料或更换设备可能导致存档无法读取。当前版本不包含云端账号同步。</div><div class="actions"><button class="btn light" onclick="exportSave()">导出存档备份</button><button class="btn light" onclick="document.getElementById('importFile').click()">导入存档</button><input id="importFile" type="file" accept="application/json" class="hide" onchange="importSave(event)"></div>`,"c6")}
+ ${card("关于 AAS V1.0",`<p class="tiny">Aurora Academy School · Virtual Smart Campus</p><p class="tiny">幼儿园至中学 · 校园模拟 · 学习系统 · AI 角色规划</p><p class="tiny">这是单机前端可玩原型。AI 实时对话、账号登录、云端数据库、多人互动、真实支付及通知服务尚未连接。</p><button class="btn danger" onclick="resetGame()">重置游戏存档</button>`,"c6")}
+ </div>`;
+ }
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function startClass(i){
+ if(S.lessons.includes(i)){toast("这节课已经完成啦");return}
+ const s=subjects[i];
+ showModal("Quick Class · "+s.name,`<p class="tiny">${s.desc}</p><div class="notice"><b>本节课学习目标</b><br>1. 认识本节课的核心概念。<br>2. 通过例子理解知识。<br>3. 完成一题课堂检查。</div><div class="field"><label>课堂检查：你会如何开始学习？</label><select id="classAnswer"><option value="">请选择</option><option value="a">先理解概念，再练习应用</option><option value="b">不看题目，直接猜答案</option><option value="c">完全跳过学习</option></select></div>`,()=>{let v=document.getElementById("classAnswer").value;if(!v){toast("先选择一个答案哦");return false}if(v==="a"){S.xp=Math.min(100,S.xp+12);S.coins+=5;S.quizDone++;toast("课堂检查正确！+5 CC · +12 成长值")}else{S.xp=Math.min(100,S.xp+4);toast("已完成课堂体验，继续加油！")}S.lessons.push(i);log("完成 "+s.name+" Quick Class。");save();render("learn");return true});
+}
+function freeLearn(){let s=subjects[+document.getElementById("freeSub").value],t=document.getElementById("freeTopic").value.trim()||s.topic;S.xp=Math.min(100,S.xp+5);log("进行了 "+s.name+" 自由探索："+t+"。");save();toast("自由学习记录已保存！+5 成长值");render("learn")}
+function teacherProfile(i){let t=teachers[i];document.getElementById("teacherProfile").innerHTML=`<div class="avatar" style="width:54px;height:54px">${t.emoji}</div><h2 style="margin:9px 0 5px">${t.name}</h2><span class="tag">${t.subject} · Main Teacher</span><p class="tiny">${t.bio}</p><p class="tiny">基础教学风格：${t.style}</p>`}
+function filterStudents(){let el=document.getElementById("studentTable");if(!el)return;let q=(document.getElementById("studentSearch")?.value||"").toLowerCase(),f=document.getElementById("formFilter")?.value||"";let arr=S.students.filter(x=>(!q||x.name.toLowerCase().includes(q))&&(!f||x.form===f));el.innerHTML=arr.length?`<table><thead><tr><th>学生</th><th>年级</th><th>House</th><th>性格</th><th>优势科目</th><th>学习指数</th><th>互动</th></tr></thead><tbody>${arr.map(x=>`<tr><td><b>${esc(x.name)}</b></td><td>${x.form}</td><td>${x.house}</td><td>${x.trait}</td><td>${x.strength}</td><td>${x.level}/100</td><td><button class="btn light smallbtn" onclick="chatStudent(${x.id})">打招呼</button></td></tr>`).join("")}</tbody></table><p class="tiny">显示 ${arr.length} 位学生。学生的家庭背景不收集。</p>`:`<div class="empty">没有找到学生。</div>`}
+function chatStudent(id){let x=S.students.find(s=>s.id===id);let lines=["嗨！今天的课程你觉得怎么样？","我最近正在加强 "+x.weak+"，你呢？","有空一起参加校园活动吗？","我觉得 "+x.strength+" 很有趣！"];let response=lines[(S.day+x.id)%lines.length];showModal(x.name+" · 同学互动",`<div class="person"><div class="avatar">🧑‍🎓</div><div><b>${esc(x.name)}</b><small>${x.form} · ${x.trait}</small></div></div><div class="notice" style="margin-top:12px">“${response}”</div><div class="field"><label>你的回应</label><select id="reply"><option>嗨！很高兴认识你。</option><option>我们一起学习吧！</option><option>要不要一起参加活动？</option><option>我想了解你的兴趣。</option></select></div>`,()=>{log("和同学 "+x.name+" 进行了友好交流。");toast("你和 "+x.name+" 认识啦！");save();return true})}
+function newStudent(){let n=S.students.length+1,names=["Oliver","Yuki","Mira","Harith","Elena","Jun Kai","Ariana","Zack","Irfan","Chloe"];let tr=["热心助人","独立好奇","幽默健谈","安静细心","活泼开朗"];let x={id:Date.now(),name:names[n%names.length]+" "+["Tan","Lee","Lim","Ng"][n%4],form:"Form "+(1+n%5),house:["FIRE","WATER","EARTH","WIND"][n%4],trait:tr[n%tr.length],strength:["Science","English","Art","Sports"][n%4],weak:["Mathematics","BM","Sejarah","Geografi"][n%4],level:50+n%40};S.students.push(x);log("新生 "+x.name+" 入学。");save();render("students");toast("新生入学成功！")}
+function joinActivity(name,cost){if(S.activity.includes(name)){toast("你已经加入这个活动");return}if(S.coins<cost){toast("校园币不足");return}S.coins-=cost;S.activity.push(name);log("加入 "+name+"，支付 "+cost+" CC。");save();render("activities");toast("成功加入 "+name+"！")}
+function visitPlace(name){S.xp=Math.min(100,S.xp+3);log("探索了 "+name+"。");save();toast("你已探索 "+name+" · +3 成长值")}
+function saveProfile(){S.player=document.getElementById("playerName").value.trim()||"Aurora Student";S.house=document.getElementById("playerHouse").value;save();toast("个人资料已保存");render("records")}
+function showModal(title,body,onok){let root=document.getElementById("modalroot");root.innerHTML=`<div class="modalback" id="modalback"><div class="modal"><h2>${title}</h2>${body}<div class="modalfoot"><button class="btn light" onclick="closeModal()">取消</button><button class="btn primary" id="modalok">完成</button></div></div></div>`;document.getElementById("modalback").addEventListener("click",e=>{if(e.target.id==="modalback")closeModal()});document.getElementById("modalok").onclick=()=>{if(onok()!==false)closeModal()}}
+function closeModal(){document.getElementById("modalroot").innerHTML=""}
+function exportSave(){let blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"}),u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download="AAS-save-backup.json";a.click();URL.revokeObjectURL(u);toast("存档备份已导出")}
+function importSave(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(!d.coins||!Array.isArray(d.students))throw 0;S=d;save();render("home");toast("存档导入成功")}catch(err){toast("存档文件无效")}};r.readAsText(f)}
+function resetGame(){if(confirm("确定重置游戏吗？当前进度会被清除。")){S=fresh();save();render("home");toast("游戏已重新开始")}}
+updateTop();render();
+</script>
+</body>
+</html>
